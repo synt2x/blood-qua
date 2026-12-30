@@ -13,6 +13,7 @@
   <p>
     <a href="#-what-it-does">What it does</a> •
     <a href="#-how-to-use">How to use</a> •
+    <a href="#-install">Install</a> •
     <a href="#-what-you-get">What you get</a> •
     <a href="#-quality-gate">Quality gate</a> •
     <a href="#-layout">Layout</a>
@@ -55,6 +56,53 @@ Invoke the skill in your agent chat:
 ```
 
 The skill routes the work automatically: new project, port, review, tests, lint/format, or performance — based on what you asked.
+
+## 📥 Install
+
+### Skills CLI
+
+Node.js **22.20+**, nothing else:
+
+```bash
+npx skills add synt2x/blood-qua -g -a opencode
+```
+
+For Claude Code:
+
+```bash
+npx skills add synt2x/blood-qua -g -a claude-code
+```
+
+Both at once:
+
+```bash
+npx skills add synt2x/blood-qua -g -a opencode claude-code
+```
+
+Drop `-g` to install into the current project instead of globally.
+
+### By hand
+
+Copy [`skills/blood-qua`](skills/blood-qua) into the skills directory of your agent:
+
+```powershell
+$src = ".\skills\blood-qua"
+Copy-Item -Recurse -Force $src "$env:USERPROFILE\.agents\skills\blood-qua"
+Copy-Item -Recurse -Force $src "$env:USERPROFILE\.config\opencode\skills\blood-qua"
+Copy-Item -Recurse -Force $src "$env:USERPROFILE\.claude\skills\blood-qua"
+```
+
+| Agent | Directory |
+| :--- | :--- |
+| OpenCode | `~/.agents/skills/` or `~/.config/opencode/skills/` |
+| Claude Code | `~/.claude/skills/` |
+
+### Claude Code plugin
+
+```bash
+/plugin marketplace add synt2x/blood-qua
+/plugin install blood-qua@blood-qua
+```
 
 ## ✅ What you get
 
