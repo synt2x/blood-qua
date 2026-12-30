@@ -1,0 +1,15 @@
+{
+  "name": "blood-qua",
+  "description": "Blood skill for AI agents: write, finish, improve, optimize and polish Blood code, and rewrite apps from other languages to Blood via @blood-qua.",
+  "owner": {
+    "name": "synt2x",
+    "url": "https://github.com/synt2x"
+  },
+  "plugins": [
+    {
+      "name": "blood-qua",
+      "source": "./",
+      "description": "Blood skill for AI agents: write, finish, improve, optimize and polish Blood code, and rewrite apps from other languages to Blood via @blood-qua."
+    }
+  ]
+}
