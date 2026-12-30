@@ -1,6 +1,11 @@
 ---
 name: blood-qua
-description: Write, complete, and polish code in the Blood programming language. Use whenever Blood code or a package.blood file is in play, or when the user invokes @blood-qua — review, finish, improve, optimize, refactor, or debug Blood code. When @blood-qua is invoked and the code (or the idea) is in another language (Python, JS/TS, Go, Rust, C#, Java, C++, etc.), the result MUST be a Blood program: rewrite/port it to Blood, preserving behavior. If the user gives only an idea, build it in Blood from scratch. Also use when the user mentions Blood, blood check/build/test/run, package.blood, ownership/effects in Blood, or asks to "make it work in Blood" — even if they don't say "skill".
+description: >-
+  Write, complete, and polish code in the Blood programming language.
+  Use whenever Blood code or a package.blood file is in play, or when the user invokes @blood-qua — review, finish, improve, optimize, refactor, or debug Blood code.
+  When @blood-qua is invoked and the code (or the idea) is in another language (Python, JS/TS, Go, Rust, C#, Java, C++, etc.), the result MUST be a Blood program: rewrite/port it to Blood, preserving behavior.
+  If the user gives only an idea, build it in Blood from scratch.
+  Also use when the user mentions Blood, blood check/build/test/run, package.blood, ownership/effects in Blood, or asks to "make it work in Blood" — even if they don't say "skill".
 ---
 
 # Blood Quality
